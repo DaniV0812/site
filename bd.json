@@ -1,0 +1,58 @@
+[
+  {
+    "nome": "Lucas Mendes Silva",
+    "cpf": 45678912345,
+    "gmail": "lucas.mendes22@gmail.com",
+    "telefone": "(21)98765-4321",
+    "senha": "LucasM@2026",
+    "cep": "20040-010",
+    "rua": "Avenida Rio Branco",
+    "numero casa": 145,
+    "bairro": "Centro",
+    "cidade": "Rio de Janeiro",
+    "estado": "Rio de Janeiro",
+    "data_nasc": "05/03/2004"
+  },
+  {
+    "nome": "Beatriz Almeida Santos",
+    "cpf": 78945612309,
+    "gmail": "beatriz.almeida.santos@gmail.com",
+    "telefone": "(41)99123-7890",
+    "senha": "BiaAlmeida25",
+    "cep": "80230-080",
+    "rua": "Rua XV de Novembro",
+    "numero casa": 872,
+    "bairro": "Centro",
+    "cidade": "Curitiba",
+    "estado": "Paraná",
+    "data_nasc": "18/11/2003"
+  },
+  {
+    "nome": "Rafael Gomes Pereira",
+    "cpf": 32165498702,
+    "gmail": "rafael.gomes.pereira@hotmail.com",
+    "telefone": "(61)99876-5432",
+    "senha": "RafaelGP2026",
+    "cep": "70710-000",
+    "rua": "Quadra 01 Bloco B",
+    "numero casa": 312,
+    "bairro": "Asa Norte",
+    "cidade": "Brasília",
+    "estado": "Distrito Federal",
+    "data_nasc": "27/08/2002"
+  },
+  {
+    "nome": "Julia Ferreira Costa",
+    "cpf": 15975346820,
+    "gmail": "julia.ferreira.costa@gmail.com",
+    "telefone": "(85)99741-2589",
+    "senha": "JuliaFC@24",
+    "cep": "60150-070",
+    "rua": "Avenida Dom Luís",
+    "numero casa": 650,
+    "bairro": "Aldeota",
+    "cidade": "Fortaleza",
+    "estado": "Ceará",
+    "data_nasc": "12/06/2005"
+  }
+]
